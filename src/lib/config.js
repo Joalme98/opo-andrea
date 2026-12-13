@@ -9,4 +9,5 @@ export const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY || 'sb_p
 // Dominio ficticio para convertir el usuario ("andrea") en el email que pide Supabase.
 export const USER_EMAIL_DOMAIN = 'opo-andrea.app';
 
-export const CLOUD = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
+// VITE_LOCAL=1 fuerza el modo local (vista previa sin base de datos)
+export const CLOUD = !import.meta.env.VITE_LOCAL && Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
