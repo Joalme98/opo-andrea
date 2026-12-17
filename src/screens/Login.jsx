@@ -16,7 +16,7 @@ export default function Login({ onLogin }) {
     <div className="login">
       <form className="card login-card" onSubmit={submit}>
         <img src="./icon.svg" alt="" width="64" height="64" />
-        <h1>Opo Andrea</h1>
+        <h1>Oposiciones</h1>
         <p className="muted">Entra para seguir donde lo dejaste.</p>
         <label>Usuario<input value={u} onChange={(e) => setU(e.target.value)} autoCapitalize="none" autoComplete="username" /></label>
         <label>Contraseña<input type="password" value={p} onChange={(e) => setP(e.target.value)} autoComplete="current-password" /></label>

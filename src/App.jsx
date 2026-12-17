@@ -112,7 +112,7 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <div>
-          <div className="brand">Opo Andrea</div>
+          <div className="brand">Oposiciones</div>
           <select className="opo-select" value={opo.id} onChange={(e) => ctx.setOpo(e.target.value)} aria-label="Oposición activa">
             {OPOSICIONES.map((o) => <option key={o.id} value={o.id}>{o.nombre}</option>)}
           </select>

@@ -1,4 +1,4 @@
-# Opo Andrea
+# Oposiciones
 
 App de estudio de oposiciones (iPad, móvil y ordenador) con login, progreso en la nube y dos oposiciones:
 
@@ -26,7 +26,7 @@ Pantallas: Inicio, Temario (lector + test por tema), Repaso (repetición espacia
 2. Sube este proyecto a la rama `main`.
 3. **Settings → Pages → Source: GitHub Actions**.
 4. **Settings → Secrets and variables → Actions → Variables**: crea `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` con los valores del paso 1.5.
-5. Cada `push` a `main` publica la app en `https://<tu-usuario>.github.io/<repo>/`.
+5. Cada `push` a `main` publica la app en `https://<tu-usuario>.github.io/<repo>/ (ahora: https://joalme98.github.io/oposicion_AGB/)`.
 
 En el iPad: abrir la web en Safari → Compartir → **Añadir a pantalla de inicio**.
 
